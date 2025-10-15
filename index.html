@@ -11,13 +11,14 @@
 </head>
 
 <body>
-
+    
     <header>
         <img src="logo.svg" alt="Logo Faculdade EXEMPLO®">
         <h1>Faculdade EXEMPLO<sup>®</sup></h1>
         <p>Onde os fracos não tem vez</p>
     </header>
 
+    <!--Menu de navegação do site-->
     <nav>
         <a href="index.html" title="Página inicial da Faculdade EXEMPLO®">Início</a>
         <a href="#cursos" title="Cursos da Faculdade EXEMPLO®">Cursos</a>
@@ -28,6 +29,7 @@
         <a href="" title="">Perguntas</a>
     </nav>
 
+    <!--Menu secundario de navegação do site-->
     <nav class="submenu">
         <a href="#alunos" title="Área do Aluno">Alunos</a> |
         <a href="#professores" title="Área do Professor">Professores</a> |
@@ -41,7 +43,8 @@
     </div>
 
     <main>
-        <section id="quemSomos"> <!--seção quem somos-->
+        <!--seção quem somos-->
+        <section id="quemSomos"> 
             <h2>Quem Somos</h2>
             <p>A Faculdade EXEMPLO<sup>®</sup> é a instituição mais conceituada de ensino superior de Sorocaba, dedicada
                 à formação de profissionais preparados para os desafios do mercado com cursos de graduação e
@@ -50,7 +53,8 @@
                 atuais.</p>
         </section>
 
-        <section id="historia"><!--seção falando sobre a historia da universidade-->
+        <!--seção falando sobre a historia da universidade-->
+        <section id="historia">
             <h2>História da Faculdade EXEMPLO<sup>®</sup></h2>
             <p>A Faculdade EXEMPLO<sup>®</sup> foi fundada em 1995, em Sorocaba, com o objetivo de oferecer educação
                 superior de qualidade para a região. Desde então, cresceu de um pequeno campus para uma instituição
@@ -67,8 +71,8 @@
                 extensão em Sorocaba e região.</p>
         </section>
 
-
-        <section id="cursos"><!--seção mostrando alguns dos cursos disponiveis-->
+        <!--seção mostrando alguns dos cursos disponiveis-->
+        <section id="cursos">
             <h2>Nossos Cursos</h2>
             <ul>
                 <li><a href="cursos/administracao.html" title="Curso de Administração">Administração</a></li>
@@ -80,8 +84,9 @@
             </ul>
         </section>
 
+        <!--Tabela mostrando mensalidades e duração dos cursos citados-->
         <section>
-            <h2>Valores e Mensalidades</h2><!--Tabela mostrando mensalidades e duração dos cursos citados-->
+            <h2>Valores e Mensalidades</h2>
             <table border="1">
                 <thead>
                     <tr>
@@ -121,7 +126,29 @@
             </table>
         </section>
 
+        <!--Seção de Documentos-->
+        <section id="documentos">
+            <h2>Documentos Importantes</h2>
+            <ul>
+                <li><a href="#">Regulamento Acadêmico (PDF)</a></li>
+                <li><a href="#">Calendário Escolar 2025</a></li>
+                <li><a href="#">Manual do Estudante</a></li>
+            </ul>
+        </section>
 
+        <!--Seção de Avisos-->
+        <section id="avisos">
+            <h2>Avisos e Comunicados</h2>
+            <ul>
+                <li><strong>[06/10/2025]</strong> — Matrículas abertas para o semestre 2025.2</li>
+                <li><strong>[20/09/2025]</strong> — Período de provas começa em 10 de outubro.</li>
+                <li><strong>[15/09/2025]</strong> — Semana da Computação confirmada!</li>
+            </ul>
+        </section>
+
+
+
+        <!--Seção de Infraestrutura-->
         <section>
             <h2>Infraestrutura</h2><!--seção Mostrando um pouco da infraestrutura da universidade-->
             <img src="campus.jpg" alt="Vista do campus da Faculdade EXEMPLO® com biblioteca e laboratórios"
@@ -130,8 +157,23 @@
             <p>Estamos sempre investindo em tecnologia e inovação.</p>
         </section>
 
+        <!--Seção de Localização-->
+        <section id="localizacao">
+            <h2>Localização</h2>
+            <p>Estamos localizados no coração de Sorocaba, com fácil acesso a transporte público e estacionamento
+                próprio.</p>
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.107703429749!2d-47.45249968447812!3d-23.5014972656741!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c58a8b31b9a7a3%3A0x94e25f4a5adbe82f!2sSorocaba%2C%20SP!5e0!3m2!1spt-BR!2sbr!4v1710186515205"
+                width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen=""
+                loading="lazy"></iframe>
+        </section>
+
+
+
+        <!--seção demostrando o corpo docente-->
         <section>
-            <h2>Corpo Docente</h2><!--seção demostrando o corpo docente-->
+            <h2>Corpo Docente</h2>
             <img src="docentes.jpg" alt="Docentes da Faculdade EXEMPLO®"
                 style="margin: 0 auto;width: 800px;border-radius: 12px;">
             <p>Nosso corpo docente é formado por mestres e doutores com produção científica em áreas como gestão e
@@ -141,7 +183,8 @@
                 integrando teoria e prática.</p>
         </section>
 
-        <section id="carreiras"><!--seção mostrando o plano de carreira da universidade-->
+        <!--seção mostrando o plano de carreira da universidade-->
+        <section id="carreiras">
             <h2>Carreiras</h2>
 
             <article>
@@ -168,9 +211,9 @@
             </article>
         </section>
 
-
+        <!--seção Mostrando as ultimas noticias relacionadas a universidade-->
         <section>
-            <h2>Notícias Recentes</h2><!--seção Mostrando as ultimas noticias relacionadas a universidade-->
+            <h2>Notícias Recentes</h2>
             <article itemscope itemtype="https://schema.org/NewsArticle">
                 <h3 itemprop="headline">Semana Acadêmica 2025</h3>
                 <p itemprop="description">A Faculdade EXEMPLO<sup>®</sup> realizou sua tradicional Semana Acadêmica com
@@ -182,7 +225,8 @@
             </article>
         </section>
 
-        <section id="eventos"><!--seção indicando a programação dos proximos eventos-->
+        <!--seção indicando a programação dos proximos eventos-->
+        <section id="eventos">
             <h2>Eventos Futuros</h2>
 
             <article>
@@ -212,9 +256,21 @@
             </article>
         </section>
 
+        <!--Seção de pesquisa-->
+        <section id="pesquisa">
+            <h2>Pesquisa e Extensão</h2>
+            <p>Nossos alunos participam de projetos inovadores que unem teoria e prática.</p>
+            <ul>
+                <li><strong>Projeto Solar+</strong> — Painéis fotovoltaicos aplicados à agricultura.</li>
+                <li><strong>Laboratório de Robótica</strong> — Desenvolvimento de drones e IA embarcada.</li>
+                <li><strong>Extensão Social</strong> — Aulas gratuitas de informática para a comunidade.</li>
+            </ul>
+        </section>
 
+
+        <!--seção mostrando depoismentos de alunos e professores-->
         <section>
-            <h2>Depoimentos</h2><!--seção mostrando depoismentos de alunos e professores-->
+            <h2>Depoimentos</h2>
             <blockquote>
                 <p itemprop="reviewBody">"A Faculdade EXEMPLO<sup>®</sup> mudou minha vida. Hoje atuo em uma grande
                     empresa graças à formação recebida."</p>
@@ -234,8 +290,9 @@
             </blockquote>
         </section>
 
+        <!--seção de perguntas frequentes-->
         <section>
-            <h2>Perguntas Frequentes</h2><!--seção de perguntas frequentes-->
+            <h2>Perguntas Frequentes</h2>
             <details>
                 <summary>Quais são os horários de funcionamento?</summary>
                 <p>Segunda a sexta das 7h às 22h, sábado das 8h às 14h.</p>
@@ -306,8 +363,8 @@
 
         </section>
 
-
-        <section id="contatos"><!--seção para o usuario entrar em contato-->
+        <!--seção para o usuario entrar em contato-->
+        <section id="contatos">
             <h2>Fale Conosco</h2>
             <form action="obrigado.html" method="post">
                 <label>Nome:</label><br>
@@ -322,7 +379,8 @@
 
     </main>
 
-    <footer><!--Rodape da pagina web-->
+    <!--Rodape da pagina web-->
+    <footer>
         <p>&copy; 2025 Faculdade EXEMPLO<sup>®</sup> - Todos os direitos reservados</p>
         <p>Endereço: Rua da Educação, 123 - Sorocaba</p>
         <p>Telefone: (00) 1234-5678</p>

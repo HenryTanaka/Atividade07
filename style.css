@@ -1,20 +1,26 @@
+/* BODY */
 body {
     margin: 0;
     padding: 0;
     font-family: Arial, sans-serif;
     background: #23bdf0;
+    color: #333;
+    display: flex;             
+    flex-direction: column;    
+    min-height: 100vh;
 }
 
-header,
-nav,
-main,
-footer {
-    padding: 20px;
-}
-
+/* HEADER */
 header {
     background: linear-gradient(135deg, #004080, #0066cc);
     color: white;
+    position: relative;
+    display: flex;             
+    flex-direction: column;   
+    align-items: center;       
+    justify-content: center;   
+    text-align: center;
+    padding: 20px;
 }
 
 header h1,
@@ -25,26 +31,82 @@ header p {
 header p {
     margin-top: -10px;
     color: #48a3ff;
+    font-size: 18px;
 }
 
+header img {
+    display: block;
+    margin: 10px auto 0 auto;
+    max-width: 150px;
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.05);
+}
+
+
+/*                    MENU PRINCIPAL                 */
+
 nav {
-    display: flex;
-    justify-content: center;
+    display: flex;             
+    justify-content: center;  
+    align-items: center;      
     background: #0066cc;
+    flex-wrap: wrap;          
+    gap: 10px;
+    padding: 15px;
 }
 
 nav a {
     color: white;
     margin-right: 15px;
     text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: 0.2s all;
 }
+
+nav a:hover {
+    background-color: #004080;
+}
+
+
+/*                     SUBMENU                       */
+
+.submenu {
+    display: flex;            
+    justify-content: center;   
+    align-items: center;       
+    background-color: #e0e0e0;
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    gap: 15px;
+}
+
+.submenu a {
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s all;
+}
+
+.submenu a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+
+/*                     BANNER                         */
 
 .banner {
     position: relative;
+    display: flex;             
+    justify-content: center;  
+    align-items: center;      
     height: 150px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
     color: white;
     text-align: center;
     overflow: hidden;
@@ -63,22 +125,49 @@ nav a {
 .banner h2 {
     position: relative;
     z-index: 1;
+    font-size: 28px;
+    font-weight: bold;
 }
 
+
+/*                     SECTIONS                       */
+
 section {
+    display: flex;            
+    flex-direction: column;   
+    align-items: flex-start;   
     width: 800px;
     margin: 20px auto;
     background: white;
     padding: 15px 35px;
     border: 1px solid #ddd;
     border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #004080;
+    margin-bottom: 15px;
+    font-size: 24px;
+}
+
+
+/*                       LISTAS                        */
+
+ul.flex-list {
+    display: flex;            
+    flex-wrap: wrap;           
+    justify-content: center;   
+    gap: 10px;                 
+    padding: 0;
+    margin: 0;
+    list-style: none;
 }
 
 li {
     margin-top: 10px;
     margin-bottom: 35px;
     margin-right: 10px;
-    list-style-type: none;
     display: inline-block;
 }
 
@@ -88,52 +177,18 @@ li a {
     border: 2px solid #0066cc;
     border-radius: 12px;
     text-decoration: none;
+    transition: 0.2s all;
 }
 
 li a:hover {
     background-color: #0066cc;
     color: white;
-    transition: 0.1s all;
 }
 
-footer {
-    background: #222;
-    color: white;
-    text-align: center;
-}
 
-footer a {
-    color: #48a3ff;
-}
+/*                       TABELAS                      */
 
-header img {
-    display: block;
-    margin: 0 auto;
-    margin-top: 10px;
-    max-width: 150px;
-}
-
-.submenu {
-    background-color: #e0e0e0;
-    padding: 10px;
-    text-align: center;
-    margin-bottom: 20px;
-    border-radius: 8px;
-}
-
-.submenu a {
-    color: #333;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-}
-
-.submenu a:hover {
-    color: #0056b3;
-    text-decoration: underline;
-}
-
-table { /* Define um estilo para a tabela*/
+table {
     width: 100%;
     border-collapse: collapse;
     margin: 15px 0;
@@ -154,12 +209,19 @@ tr:nth-child(even) {
     background-color: #f2f2f2;
 }
 
-article { /*Define um estilo para as partes de Carreiras, Noticias recenetes e eventos futuros da pagina*/
+
+/*                 ARTICLES / NOTÍCIAS               */
+
+article {
+    display: flex;             
+    flex-direction: column;        
+    justify-content: flex-start;  
     margin-bottom: 25px;
     padding: 10px 15px;
     border-left: 4px solid #0066cc;
     background-color: #fafafa;
     border-radius: 8px;
+    transition: 0.2s all;
 }
 
 article h3 {
@@ -171,15 +233,21 @@ article p {
     line-height: 1.6;
 }
 
+
+/*                     DETAILS / FAQ                  */
+
 details {
+    display: flex;             
+    flex-direction: column;    
     background-color: #f9f9f9;
     border: 1px solid #ddd;
     border-radius: 8px;
     padding: 10px 15px;
     margin-bottom: 10px;
+    transition: 0.2s all;
 }
 
-details summary { /*Define o estilo das perguntas frequentes*/
+details summary {
     font-weight: bold;
     color: #0066cc;
     cursor: pointer;
@@ -195,7 +263,13 @@ details p {
     color: #333;
 }
 
-#contatos { /*Define o estilo da seção fale conosco*/
+
+/*                   FORMULÁRIO CONTATOS             */
+
+#contatos {
+    display: flex;           
+    flex-direction: column;   
+    align-items: center;       
     background-color: white;
     width: 800px;
     margin: 30px auto;
@@ -205,16 +279,11 @@ details p {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
-#contatos h2 {
-    color: #004080;
-    text-align: center;
-    margin-bottom: 20px;
-}
-
 #contatos form {
-    display: flex;
-    flex-direction: column;
+    display: flex;             
+    flex-direction: column;   
     gap: 15px;
+    align-items: stretch;    
 }
 
 #contatos label {
@@ -242,7 +311,6 @@ details p {
     outline: none;
 }
 
-/* Botão de envio */
 #contatos input[type="submit"] {
     width: 160px;
     padding: 12px;
@@ -267,9 +335,60 @@ details p {
     transform: scale(0.97);
 }
 
-/* Ajustes do textarea */
 #contatos textarea {
     resize: vertical;
     min-height: 120px;
     font-family: Arial, sans-serif;
+}
+
+
+/*                     FOOTER                         */
+
+footer {
+    display: flex;             
+    flex-direction: column;    
+    justify-content: center;   
+    align-items: center;       
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+footer a {
+    color: #48a3ff;
+    text-decoration: none;
+    transition: 0.2s all;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/*                  IMAGENS E RESPONSIVO             */
+
+img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.02);
+}
+
+@media (max-width: 900px) {
+    section, #contatos {
+        width: 95%;
+        padding: 15px;
+    }
+    nav {
+        flex-direction: column; 
+    }
+    .submenu {
+        flex-direction: column; 
+    }
 }
